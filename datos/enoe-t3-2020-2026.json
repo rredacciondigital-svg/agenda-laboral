@@ -1,0 +1,1658 @@
+{
+  "description": "Transcripción de cuatro indicadores de las tablas por entidad federativa publicadas por INEGI para julio-septiembre de 2020 a 2026. Cifras porcentuales de cada publicación original; pueden existir revisiones posteriores. No son promedios anuales.",
+  "sourceOrganization": "INEGI",
+  "tables": {
+    "2020": {
+      "source": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/enoe_n_nota_tecnica_trim3_2020.pdf#page=21",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 55.5,
+          "unemployment": 5.1,
+          "underemployment": 17,
+          "informality": 54.2
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 57.3,
+          "unemployment": 5.2,
+          "underemployment": 6.4,
+          "informality": 39.9
+        },
+        {
+          "entity": "Baja California",
+          "participation": 57.1,
+          "unemployment": 2.8,
+          "underemployment": 7.6,
+          "informality": 37.1
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 60.3,
+          "unemployment": 7.3,
+          "underemployment": 22.5,
+          "informality": 37.6
+        },
+        {
+          "entity": "Campeche",
+          "participation": 54.9,
+          "unemployment": 3.8,
+          "underemployment": 19.1,
+          "informality": 56.9
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 58,
+          "unemployment": 7.3,
+          "underemployment": 13.3,
+          "informality": 36.9
+        },
+        {
+          "entity": "Colima",
+          "participation": 60,
+          "unemployment": 4.1,
+          "underemployment": 15.2,
+          "informality": 51.8
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 52.4,
+          "unemployment": 3.5,
+          "underemployment": 16,
+          "informality": 74.3
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 60.4,
+          "unemployment": 4.6,
+          "underemployment": 10.2,
+          "informality": 36.6
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 50.9,
+          "unemployment": 8,
+          "underemployment": 24.4,
+          "informality": 44
+        },
+        {
+          "entity": "Durango",
+          "participation": 58.4,
+          "unemployment": 4.7,
+          "underemployment": 11.4,
+          "informality": 51.5
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 58.4,
+          "unemployment": 6.5,
+          "underemployment": 23.2,
+          "informality": 55.6
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 57.3,
+          "unemployment": 3.3,
+          "underemployment": 10.8,
+          "informality": 78.5
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 53.4,
+          "unemployment": 3.3,
+          "underemployment": 17.4,
+          "informality": 73.8
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 59.1,
+          "unemployment": 5,
+          "underemployment": 11.3,
+          "informality": 47.2
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 53,
+          "unemployment": 6.7,
+          "underemployment": 19.7,
+          "informality": 52.9
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 56,
+          "unemployment": 2.5,
+          "underemployment": 13,
+          "informality": 65
+        },
+        {
+          "entity": "Morelos",
+          "participation": 52.8,
+          "unemployment": 2.8,
+          "underemployment": 8,
+          "informality": 64.9
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 69.1,
+          "unemployment": 5.2,
+          "underemployment": 19.6,
+          "informality": 51.7
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 58.4,
+          "unemployment": 5.5,
+          "underemployment": 13.3,
+          "informality": 35.4
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 59,
+          "unemployment": 3.1,
+          "underemployment": 22.1,
+          "informality": 76.6
+        },
+        {
+          "entity": "Puebla",
+          "participation": 57.5,
+          "unemployment": 4.7,
+          "underemployment": 16.8,
+          "informality": 69
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 52.7,
+          "unemployment": 8.2,
+          "underemployment": 7.3,
+          "informality": 43
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 57.1,
+          "unemployment": 10,
+          "underemployment": 23,
+          "informality": 48
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 55.6,
+          "unemployment": 3.9,
+          "underemployment": 19,
+          "informality": 55.5
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 53.7,
+          "unemployment": 5.3,
+          "underemployment": 12.4,
+          "informality": 45.9
+        },
+        {
+          "entity": "Sonora",
+          "participation": 54.3,
+          "unemployment": 6.7,
+          "underemployment": 12.3,
+          "informality": 41.2
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 50.4,
+          "unemployment": 7.4,
+          "underemployment": 17.8,
+          "informality": 62.2
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 56.2,
+          "unemployment": 3.8,
+          "underemployment": 26.4,
+          "informality": 42.3
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 57.4,
+          "unemployment": 6.4,
+          "underemployment": 26.2,
+          "informality": 68.5
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 50.3,
+          "unemployment": 2.8,
+          "underemployment": 23.5,
+          "informality": 65.9
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 62.1,
+          "unemployment": 3.6,
+          "underemployment": 18.7,
+          "informality": 56.6
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 58.5,
+          "unemployment": 3.9,
+          "underemployment": 14,
+          "informality": 63
+        }
+      ]
+    },
+    "2021": {
+      "source": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/enoe_n_nota_tecnica_trim3_2021.pdf#page=17",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 59.4,
+          "unemployment": 4.2,
+          "underemployment": 12.9,
+          "informality": 56.3
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 59.4,
+          "unemployment": 4.6,
+          "underemployment": 5.9,
+          "informality": 40.8
+        },
+        {
+          "entity": "Baja California",
+          "participation": 60.7,
+          "unemployment": 2.9,
+          "underemployment": 5,
+          "informality": 37.7
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 66.8,
+          "unemployment": 4.3,
+          "underemployment": 18.2,
+          "informality": 36.7
+        },
+        {
+          "entity": "Campeche",
+          "participation": 61.1,
+          "unemployment": 3.1,
+          "underemployment": 17.1,
+          "informality": 62.6
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 61,
+          "unemployment": 4.9,
+          "underemployment": 7.2,
+          "informality": 36
+        },
+        {
+          "entity": "Colima",
+          "participation": 66.9,
+          "unemployment": 2.9,
+          "underemployment": 11.1,
+          "informality": 49.3
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 55.4,
+          "unemployment": 3.3,
+          "underemployment": 10.3,
+          "informality": 78
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 61.4,
+          "unemployment": 3,
+          "underemployment": 7.2,
+          "informality": 37.4
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 60.6,
+          "unemployment": 7,
+          "underemployment": 19.1,
+          "informality": 49.3
+        },
+        {
+          "entity": "Durango",
+          "participation": 61.9,
+          "unemployment": 4.2,
+          "underemployment": 7.3,
+          "informality": 51.9
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 60.7,
+          "unemployment": 5.4,
+          "underemployment": 17.2,
+          "informality": 56.6
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 58.9,
+          "unemployment": 1.6,
+          "underemployment": 10.8,
+          "informality": 78.2
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 57.7,
+          "unemployment": 2.9,
+          "underemployment": 12.2,
+          "informality": 73.4
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 61.1,
+          "unemployment": 3.4,
+          "underemployment": 6.7,
+          "informality": 47
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 58.8,
+          "unemployment": 5.9,
+          "underemployment": 16.2,
+          "informality": 57
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 59.6,
+          "unemployment": 2.2,
+          "underemployment": 17.7,
+          "informality": 64.3
+        },
+        {
+          "entity": "Morelos",
+          "participation": 54.8,
+          "unemployment": 2.5,
+          "underemployment": 5,
+          "informality": 67.2
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 64.7,
+          "unemployment": 3.4,
+          "underemployment": 13.8,
+          "informality": 60.8
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 61,
+          "unemployment": 4.6,
+          "underemployment": 7.8,
+          "informality": 37.1
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 57.4,
+          "unemployment": 1.7,
+          "underemployment": 15.3,
+          "informality": 80.7
+        },
+        {
+          "entity": "Puebla",
+          "participation": 59.8,
+          "unemployment": 4.2,
+          "underemployment": 12.8,
+          "informality": 71.4
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 57.9,
+          "unemployment": 5.4,
+          "underemployment": 4.6,
+          "informality": 43.8
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 63.7,
+          "unemployment": 4.7,
+          "underemployment": 7,
+          "informality": 46.5
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 60.8,
+          "unemployment": 4.2,
+          "underemployment": 20.8,
+          "informality": 57.5
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 56.6,
+          "unemployment": 2.9,
+          "underemployment": 10.8,
+          "informality": 48.2
+        },
+        {
+          "entity": "Sonora",
+          "participation": 62.8,
+          "unemployment": 4.4,
+          "underemployment": 11.1,
+          "informality": 41.1
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 55.6,
+          "unemployment": 6.3,
+          "underemployment": 13.3,
+          "informality": 62.4
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 60.3,
+          "unemployment": 3.7,
+          "underemployment": 15.8,
+          "informality": 45.9
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 61.8,
+          "unemployment": 5.5,
+          "underemployment": 22.5,
+          "informality": 71.8
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 53.6,
+          "unemployment": 3.4,
+          "underemployment": 17.3,
+          "informality": 71.5
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 63.5,
+          "unemployment": 2.4,
+          "underemployment": 11.3,
+          "informality": 61
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 59.8,
+          "unemployment": 3.8,
+          "underemployment": 15.2,
+          "informality": 62
+        }
+      ]
+    },
+    "2022": {
+      "source": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/enoe_n_nota_tecnica_trim3_2022.pdf#page=18",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 59.9,
+          "unemployment": 3.4,
+          "underemployment": 8.1,
+          "informality": 55.6
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 59.8,
+          "unemployment": 4,
+          "underemployment": 2.1,
+          "informality": 40.4
+        },
+        {
+          "entity": "Baja California",
+          "participation": 60.6,
+          "unemployment": 2.6,
+          "underemployment": 3.2,
+          "informality": 37
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 68.7,
+          "unemployment": 2.9,
+          "underemployment": 9.8,
+          "informality": 36.7
+        },
+        {
+          "entity": "Campeche",
+          "participation": 61.9,
+          "unemployment": 2.3,
+          "underemployment": 12.9,
+          "informality": 62.3
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 60.9,
+          "unemployment": 4.2,
+          "underemployment": 6.1,
+          "informality": 34.7
+        },
+        {
+          "entity": "Colima",
+          "participation": 66.3,
+          "unemployment": 2.6,
+          "underemployment": 5.7,
+          "informality": 48
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 56.9,
+          "unemployment": 2.3,
+          "underemployment": 8.8,
+          "informality": 77.7
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 62.2,
+          "unemployment": 2.5,
+          "underemployment": 5.6,
+          "informality": 36.8
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 61,
+          "unemployment": 5.3,
+          "underemployment": 12.6,
+          "informality": 47.7
+        },
+        {
+          "entity": "Durango",
+          "participation": 61.9,
+          "unemployment": 3.3,
+          "underemployment": 5.4,
+          "informality": 52.6
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 59.6,
+          "unemployment": 4,
+          "underemployment": 10.7,
+          "informality": 55.6
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 59.7,
+          "unemployment": 1.7,
+          "underemployment": 4.5,
+          "informality": 79.3
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 59.7,
+          "unemployment": 2.3,
+          "underemployment": 7.2,
+          "informality": 72.9
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 63,
+          "unemployment": 2.8,
+          "underemployment": 4.7,
+          "informality": 46.8
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 59.9,
+          "unemployment": 4.8,
+          "underemployment": 8.2,
+          "informality": 56.7
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 61.7,
+          "unemployment": 1.9,
+          "underemployment": 9.2,
+          "informality": 67.9
+        },
+        {
+          "entity": "Morelos",
+          "participation": 55.5,
+          "unemployment": 2.4,
+          "underemployment": 3.2,
+          "informality": 64.1
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 65.7,
+          "unemployment": 2.8,
+          "underemployment": 6.4,
+          "informality": 59.2
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 61,
+          "unemployment": 4.1,
+          "underemployment": 4.4,
+          "informality": 36.4
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 61.3,
+          "unemployment": 1.4,
+          "underemployment": 14.4,
+          "informality": 81.7
+        },
+        {
+          "entity": "Puebla",
+          "participation": 59,
+          "unemployment": 2.7,
+          "underemployment": 8,
+          "informality": 70.2
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 55,
+          "unemployment": 3.8,
+          "underemployment": 1,
+          "informality": 43.3
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 64.3,
+          "unemployment": 2.9,
+          "underemployment": 4.1,
+          "informality": 46
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 58.9,
+          "unemployment": 3.4,
+          "underemployment": 5.9,
+          "informality": 55
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 57.9,
+          "unemployment": 3.3,
+          "underemployment": 8.3,
+          "informality": 48
+        },
+        {
+          "entity": "Sonora",
+          "participation": 61.8,
+          "unemployment": 3.8,
+          "underemployment": 7.4,
+          "informality": 41.3
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 57.5,
+          "unemployment": 5.3,
+          "underemployment": 12.7,
+          "informality": 63.8
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 60.2,
+          "unemployment": 3.7,
+          "underemployment": 13.7,
+          "informality": 45
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 61.9,
+          "unemployment": 3.8,
+          "underemployment": 14.8,
+          "informality": 71.2
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 52.3,
+          "unemployment": 3.1,
+          "underemployment": 9.8,
+          "informality": 67
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 65.8,
+          "unemployment": 2,
+          "underemployment": 7.4,
+          "informality": 60.4
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 58.2,
+          "unemployment": 2.7,
+          "underemployment": 10.1,
+          "informality": 62.1
+        }
+      ]
+    },
+    "2023": {
+      "source": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/enoe_nota_tecnica_trim3_2023.pdf#page=18",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 60.6,
+          "unemployment": 3,
+          "underemployment": 8,
+          "informality": 55.1
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 60.5,
+          "unemployment": 3.2,
+          "underemployment": 2.1,
+          "informality": 41.9
+        },
+        {
+          "entity": "Baja California",
+          "participation": 61.5,
+          "unemployment": 2.4,
+          "underemployment": 3.2,
+          "informality": 36.7
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 69.1,
+          "unemployment": 3.2,
+          "underemployment": 6.6,
+          "informality": 37.9
+        },
+        {
+          "entity": "Campeche",
+          "participation": 60.8,
+          "unemployment": 1.8,
+          "underemployment": 11.1,
+          "informality": 59.9
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 60.7,
+          "unemployment": 3.9,
+          "underemployment": 3.9,
+          "informality": 33.8
+        },
+        {
+          "entity": "Colima",
+          "participation": 67.1,
+          "unemployment": 2.6,
+          "underemployment": 5.2,
+          "informality": 49.3
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 56.6,
+          "unemployment": 2.5,
+          "underemployment": 10.2,
+          "informality": 75.4
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 62.5,
+          "unemployment": 2.8,
+          "underemployment": 4.7,
+          "informality": 36.1
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 62.2,
+          "unemployment": 4.1,
+          "underemployment": 10.2,
+          "informality": 46.5
+        },
+        {
+          "entity": "Durango",
+          "participation": 60.8,
+          "unemployment": 3.1,
+          "underemployment": 5.3,
+          "informality": 51.5
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 59.6,
+          "unemployment": 3.2,
+          "underemployment": 11,
+          "informality": 53.4
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 63.1,
+          "unemployment": 1.1,
+          "underemployment": 7.6,
+          "informality": 77.4
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 60.3,
+          "unemployment": 2.6,
+          "underemployment": 11.3,
+          "informality": 73.1
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 61.9,
+          "unemployment": 3,
+          "underemployment": 3.6,
+          "informality": 47.8
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 59.9,
+          "unemployment": 4,
+          "underemployment": 10,
+          "informality": 56.6
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 60.4,
+          "unemployment": 2,
+          "underemployment": 9.2,
+          "informality": 67.1
+        },
+        {
+          "entity": "Morelos",
+          "participation": 56.2,
+          "unemployment": 2.3,
+          "underemployment": 2.9,
+          "informality": 65.6
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 65.3,
+          "unemployment": 2.3,
+          "underemployment": 5.4,
+          "informality": 59.7
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 60.8,
+          "unemployment": 3.2,
+          "underemployment": 4.1,
+          "informality": 36.9
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 61.7,
+          "unemployment": 1.9,
+          "underemployment": 14.5,
+          "informality": 81.5
+        },
+        {
+          "entity": "Puebla",
+          "participation": 62.1,
+          "unemployment": 2.6,
+          "underemployment": 7.2,
+          "informality": 69.5
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 59.2,
+          "unemployment": 2.9,
+          "underemployment": 2,
+          "informality": 44.6
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 65.5,
+          "unemployment": 2.7,
+          "underemployment": 5.2,
+          "informality": 45.3
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 62.1,
+          "unemployment": 3.1,
+          "underemployment": 7.8,
+          "informality": 54.2
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 61.7,
+          "unemployment": 3,
+          "underemployment": 7.6,
+          "informality": 47.3
+        },
+        {
+          "entity": "Sonora",
+          "participation": 62.1,
+          "unemployment": 2.9,
+          "underemployment": 6.1,
+          "informality": 40.8
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 60.1,
+          "unemployment": 4,
+          "underemployment": 12.6,
+          "informality": 62.2
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 60.3,
+          "unemployment": 3.3,
+          "underemployment": 13.4,
+          "informality": 43.1
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 61.9,
+          "unemployment": 3.7,
+          "underemployment": 15,
+          "informality": 70.9
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 54.4,
+          "unemployment": 2,
+          "underemployment": 7.1,
+          "informality": 66.6
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 65.3,
+          "unemployment": 2.1,
+          "underemployment": 8,
+          "informality": 60.1
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 58,
+          "unemployment": 2.4,
+          "underemployment": 10.4,
+          "informality": 60.9
+        }
+      ]
+    },
+    "2024": {
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/ENOE/ENOE2024_12.pdf#page=19",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 60.4,
+          "unemployment": 3,
+          "underemployment": 8,
+          "informality": 54.6
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 59.3,
+          "unemployment": 4.2,
+          "underemployment": 1.5,
+          "informality": 40.7
+        },
+        {
+          "entity": "Baja California",
+          "participation": 60.2,
+          "unemployment": 2.7,
+          "underemployment": 3.2,
+          "informality": 36.4
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 69.6,
+          "unemployment": 2.5,
+          "underemployment": 7.6,
+          "informality": 35.5
+        },
+        {
+          "entity": "Campeche",
+          "participation": 61.1,
+          "unemployment": 2,
+          "underemployment": 10.7,
+          "informality": 59.8
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 61.1,
+          "unemployment": 4.1,
+          "underemployment": 4.7,
+          "informality": 34.6
+        },
+        {
+          "entity": "Colima",
+          "participation": 66.9,
+          "unemployment": 2.3,
+          "underemployment": 6.9,
+          "informality": 46.7
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 53.8,
+          "unemployment": 2,
+          "underemployment": 7.6,
+          "informality": 76.1
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 61.6,
+          "unemployment": 2.6,
+          "underemployment": 5.7,
+          "informality": 35.9
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 63.5,
+          "unemployment": 4,
+          "underemployment": 10.9,
+          "informality": 45.3
+        },
+        {
+          "entity": "Durango",
+          "participation": 61.1,
+          "unemployment": 3.3,
+          "underemployment": 5.8,
+          "informality": 49.7
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 60,
+          "unemployment": 3.4,
+          "underemployment": 12.3,
+          "informality": 54.3
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 59.7,
+          "unemployment": 1.3,
+          "underemployment": 5.7,
+          "informality": 78.3
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 59.7,
+          "unemployment": 1.9,
+          "underemployment": 12.4,
+          "informality": 70.5
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 59.2,
+          "unemployment": 2.6,
+          "underemployment": 2.6,
+          "informality": 47.6
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 59.8,
+          "unemployment": 4,
+          "underemployment": 7.5,
+          "informality": 53.6
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 60.1,
+          "unemployment": 2.2,
+          "underemployment": 12.6,
+          "informality": 66.7
+        },
+        {
+          "entity": "Morelos",
+          "participation": 57.9,
+          "unemployment": 1.9,
+          "underemployment": 4.3,
+          "informality": 66.3
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 65.9,
+          "unemployment": 2.7,
+          "underemployment": 7,
+          "informality": 59.1
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 61.9,
+          "unemployment": 3.6,
+          "underemployment": 3.6,
+          "informality": 34.9
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 60.6,
+          "unemployment": 1,
+          "underemployment": 16.1,
+          "informality": 81.1
+        },
+        {
+          "entity": "Puebla",
+          "participation": 62.9,
+          "unemployment": 2.6,
+          "underemployment": 8.3,
+          "informality": 69.5
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 60.4,
+          "unemployment": 2.4,
+          "underemployment": 1.2,
+          "informality": 44.2
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 66.1,
+          "unemployment": 2.6,
+          "underemployment": 5.7,
+          "informality": 43.8
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 60.7,
+          "unemployment": 3.7,
+          "underemployment": 8.6,
+          "informality": 55.2
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 59.7,
+          "unemployment": 2.8,
+          "underemployment": 8.7,
+          "informality": 48.1
+        },
+        {
+          "entity": "Sonora",
+          "participation": 60.6,
+          "unemployment": 3.6,
+          "underemployment": 6,
+          "informality": 40.4
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 56.8,
+          "unemployment": 4.4,
+          "underemployment": 11,
+          "informality": 63.8
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 61,
+          "unemployment": 3.3,
+          "underemployment": 13.8,
+          "informality": 44.4
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 62.2,
+          "unemployment": 3.6,
+          "underemployment": 13.9,
+          "informality": 70.1
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 56.8,
+          "unemployment": 2.4,
+          "underemployment": 9.2,
+          "informality": 70.1
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 65.8,
+          "unemployment": 2.1,
+          "underemployment": 8.4,
+          "informality": 59.3
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 57.4,
+          "unemployment": 2.6,
+          "underemployment": 10.5,
+          "informality": 61.1
+        }
+      ]
+    },
+    "2025": {
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enoe/enoe2025_11.pdf#page=13",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 59.5,
+          "unemployment": 2.9,
+          "underemployment": 7.2,
+          "informality": 55.4
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 57.9,
+          "unemployment": 3.2,
+          "underemployment": 2.6,
+          "informality": 42
+        },
+        {
+          "entity": "Baja California",
+          "participation": 59.4,
+          "unemployment": 2.7,
+          "underemployment": 2.2,
+          "informality": 38.7
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 67.5,
+          "unemployment": 2.7,
+          "underemployment": 6.1,
+          "informality": 39.1
+        },
+        {
+          "entity": "Campeche",
+          "participation": 60.4,
+          "unemployment": 2.9,
+          "underemployment": 13.1,
+          "informality": 59.6
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 59.1,
+          "unemployment": 3.9,
+          "underemployment": 4.1,
+          "informality": 33.3
+        },
+        {
+          "entity": "Colima",
+          "participation": 67,
+          "unemployment": 2.5,
+          "underemployment": 3.8,
+          "informality": 48.2
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 54.9,
+          "unemployment": 2.5,
+          "underemployment": 7.8,
+          "informality": 77
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 60,
+          "unemployment": 2.3,
+          "underemployment": 4.4,
+          "informality": 36.5
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 62.9,
+          "unemployment": 3.9,
+          "underemployment": 11.1,
+          "informality": 46.8
+        },
+        {
+          "entity": "Durango",
+          "participation": 60.7,
+          "unemployment": 3,
+          "underemployment": 5.3,
+          "informality": 52.4
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 60.4,
+          "unemployment": 3.4,
+          "underemployment": 9.5,
+          "informality": 54.1
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 59.6,
+          "unemployment": 1.2,
+          "underemployment": 7.4,
+          "informality": 77.2
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 60.8,
+          "unemployment": 2.3,
+          "underemployment": 10.8,
+          "informality": 71.6
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 57.2,
+          "unemployment": 2.5,
+          "underemployment": 1.8,
+          "informality": 47
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 58,
+          "unemployment": 3.7,
+          "underemployment": 4.7,
+          "informality": 57.2
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 60.2,
+          "unemployment": 1.9,
+          "underemployment": 9.1,
+          "informality": 68.1
+        },
+        {
+          "entity": "Morelos",
+          "participation": 56.3,
+          "unemployment": 1.6,
+          "underemployment": 3.3,
+          "informality": 64.7
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 66.1,
+          "unemployment": 2.5,
+          "underemployment": 8.7,
+          "informality": 57
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 62,
+          "unemployment": 3.2,
+          "underemployment": 4,
+          "informality": 34.2
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 59.1,
+          "unemployment": 1.7,
+          "underemployment": 17.8,
+          "informality": 80.1
+        },
+        {
+          "entity": "Puebla",
+          "participation": 61.7,
+          "unemployment": 2.5,
+          "underemployment": 6.2,
+          "informality": 70.2
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 61,
+          "unemployment": 2.2,
+          "underemployment": 1.5,
+          "informality": 41.3
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 66,
+          "unemployment": 3.1,
+          "underemployment": 6.5,
+          "informality": 43.5
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 57.8,
+          "unemployment": 3.1,
+          "underemployment": 15.3,
+          "informality": 56.9
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 58.4,
+          "unemployment": 2.6,
+          "underemployment": 14.3,
+          "informality": 47.4
+        },
+        {
+          "entity": "Sonora",
+          "participation": 62.1,
+          "unemployment": 3.5,
+          "underemployment": 6.5,
+          "informality": 43.5
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 58.8,
+          "unemployment": 4.8,
+          "underemployment": 14.9,
+          "informality": 67.2
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 59.8,
+          "unemployment": 3.2,
+          "underemployment": 7.9,
+          "informality": 44.9
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 62.4,
+          "unemployment": 2.9,
+          "underemployment": 11.6,
+          "informality": 72.1
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 53,
+          "unemployment": 2.2,
+          "underemployment": 7.3,
+          "informality": 69.5
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 66.3,
+          "unemployment": 1.5,
+          "underemployment": 6.4,
+          "informality": 58.8
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 56.3,
+          "unemployment": 2.9,
+          "underemployment": 8.1,
+          "informality": 59.9
+        }
+      ]
+    },
+    "2026": {
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_11.pdf#page=13",
+      "rows": [
+        {
+          "entity": "Nacional",
+          "participation": 59,
+          "unemployment": 2.9,
+          "underemployment": 6.9,
+          "informality": 55
+        },
+        {
+          "entity": "Aguascalientes",
+          "participation": 59.8,
+          "unemployment": 2.8,
+          "underemployment": 4,
+          "informality": 42
+        },
+        {
+          "entity": "Baja California",
+          "participation": 59.2,
+          "unemployment": 3.3,
+          "underemployment": 2.1,
+          "informality": 36
+        },
+        {
+          "entity": "Baja California Sur",
+          "participation": 66.3,
+          "unemployment": 2.8,
+          "underemployment": 7.9,
+          "informality": 38.7
+        },
+        {
+          "entity": "Campeche",
+          "participation": 58.8,
+          "unemployment": 2.8,
+          "underemployment": 10.1,
+          "informality": 60.9
+        },
+        {
+          "entity": "Coahuila",
+          "participation": 58.7,
+          "unemployment": 3.4,
+          "underemployment": 4.1,
+          "informality": 34.8
+        },
+        {
+          "entity": "Colima",
+          "participation": 65.7,
+          "unemployment": 1.6,
+          "underemployment": 4.1,
+          "informality": 48
+        },
+        {
+          "entity": "Chiapas",
+          "participation": 54.7,
+          "unemployment": 2.3,
+          "underemployment": 8.7,
+          "informality": 77.4
+        },
+        {
+          "entity": "Chihuahua",
+          "participation": 60.5,
+          "unemployment": 2.4,
+          "underemployment": 5,
+          "informality": 35.9
+        },
+        {
+          "entity": "Ciudad de México",
+          "participation": 63.9,
+          "unemployment": 4.3,
+          "underemployment": 10.2,
+          "informality": 44.6
+        },
+        {
+          "entity": "Durango",
+          "participation": 60.2,
+          "unemployment": 3.8,
+          "underemployment": 4.5,
+          "informality": 55.9
+        },
+        {
+          "entity": "Guanajuato",
+          "participation": 61.6,
+          "unemployment": 3.6,
+          "underemployment": 10.7,
+          "informality": 53.6
+        },
+        {
+          "entity": "Guerrero",
+          "participation": 61.2,
+          "unemployment": 1.1,
+          "underemployment": 10.6,
+          "informality": 79.1
+        },
+        {
+          "entity": "Hidalgo",
+          "participation": 59.9,
+          "unemployment": 2.3,
+          "underemployment": 9.2,
+          "informality": 71.7
+        },
+        {
+          "entity": "Jalisco",
+          "participation": 55.1,
+          "unemployment": 2.4,
+          "underemployment": 1.2,
+          "informality": 48.5
+        },
+        {
+          "entity": "Estado de México",
+          "participation": 57.3,
+          "unemployment": 3.2,
+          "underemployment": 3.9,
+          "informality": 55.3
+        },
+        {
+          "entity": "Michoacán",
+          "participation": 59.3,
+          "unemployment": 1.8,
+          "underemployment": 10.5,
+          "informality": 70.6
+        },
+        {
+          "entity": "Morelos",
+          "participation": 56.6,
+          "unemployment": 1.4,
+          "underemployment": 3,
+          "informality": 65.8
+        },
+        {
+          "entity": "Nayarit",
+          "participation": 66.5,
+          "unemployment": 3.2,
+          "underemployment": 9.5,
+          "informality": 60
+        },
+        {
+          "entity": "Nuevo León",
+          "participation": 61.1,
+          "unemployment": 2.9,
+          "underemployment": 3.1,
+          "informality": 35
+        },
+        {
+          "entity": "Oaxaca",
+          "participation": 58.2,
+          "unemployment": 1.4,
+          "underemployment": 13.2,
+          "informality": 80.6
+        },
+        {
+          "entity": "Puebla",
+          "participation": 61.4,
+          "unemployment": 2.1,
+          "underemployment": 5.9,
+          "informality": 69.7
+        },
+        {
+          "entity": "Querétaro",
+          "participation": 62.1,
+          "unemployment": 2.2,
+          "underemployment": 1.1,
+          "informality": 39.1
+        },
+        {
+          "entity": "Quintana Roo",
+          "participation": 66.8,
+          "unemployment": 3.5,
+          "underemployment": 7.5,
+          "informality": 44
+        },
+        {
+          "entity": "San Luis Potosí",
+          "participation": 60.6,
+          "unemployment": 3.2,
+          "underemployment": 8.7,
+          "informality": 55.7
+        },
+        {
+          "entity": "Sinaloa",
+          "participation": 55.7,
+          "unemployment": 3.6,
+          "underemployment": 15.6,
+          "informality": 47.6
+        },
+        {
+          "entity": "Sonora",
+          "participation": 61.1,
+          "unemployment": 4.3,
+          "underemployment": 7,
+          "informality": 44
+        },
+        {
+          "entity": "Tabasco",
+          "participation": 57.9,
+          "unemployment": 4.2,
+          "underemployment": 14.1,
+          "informality": 66.1
+        },
+        {
+          "entity": "Tamaulipas",
+          "participation": 56.3,
+          "unemployment": 2.8,
+          "underemployment": 5.8,
+          "informality": 43.2
+        },
+        {
+          "entity": "Tlaxcala",
+          "participation": 60.3,
+          "unemployment": 3.6,
+          "underemployment": 10,
+          "informality": 69.1
+        },
+        {
+          "entity": "Veracruz",
+          "participation": 52,
+          "unemployment": 3,
+          "underemployment": 7.6,
+          "informality": 70.1
+        },
+        {
+          "entity": "Yucatán",
+          "participation": 63.9,
+          "unemployment": 2,
+          "underemployment": 8.3,
+          "informality": 59
+        },
+        {
+          "entity": "Zacatecas",
+          "participation": 53.9,
+          "unemployment": 2.4,
+          "underemployment": 7,
+          "informality": 60.4
+        }
+      ]
+    }
+  }
+}
