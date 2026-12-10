@@ -1,0 +1,2297 @@
+{
+  "tables": [
+    {
+      "quarter": 1,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_05.pdf#page=13",
+      "rows": [
+        {
+          "entity": "México (nacional)",
+          "occupied": 59552660,
+          "unemployed": 1560697,
+          "participation": 58.7,
+          "unemployment": 2.6,
+          "partial": 8.8,
+          "pressure": 5.2,
+          "salaried": 66,
+          "underemployment": 6.6,
+          "critical": 38.6,
+          "informality": 54.8,
+          "informalSector": 29.5
+        },
+        {
+          "entity": "Aguascalientes",
+          "occupied": 696015,
+          "unemployed": 15394,
+          "participation": 59.2,
+          "unemployment": 2.2,
+          "partial": 7,
+          "pressure": 4.3,
+          "salaried": 75.6,
+          "underemployment": 3.2,
+          "critical": 33.7,
+          "informality": 44.4,
+          "informalSector": 23.6
+        },
+        {
+          "entity": "Baja California",
+          "occupied": 1771951,
+          "unemployed": 43222,
+          "participation": 59,
+          "unemployment": 2.4,
+          "partial": 5.6,
+          "pressure": 3.3,
+          "salaried": 72.7,
+          "underemployment": 1.7,
+          "critical": 41.7,
+          "informality": 37.6,
+          "informalSector": 19.2
+        },
+        {
+          "entity": "Baja California Sur",
+          "occupied": 483495,
+          "unemployed": 10300,
+          "participation": 67,
+          "unemployment": 2.1,
+          "partial": 8.5,
+          "pressure": 6.2,
+          "salaried": 74,
+          "underemployment": 6.5,
+          "critical": 23.9,
+          "informality": 38.9,
+          "informalSector": 20.9
+        },
+        {
+          "entity": "Campeche",
+          "occupied": 427100,
+          "unemployed": 12252,
+          "participation": 60.4,
+          "unemployment": 2.8,
+          "partial": 11.4,
+          "pressure": 8,
+          "salaried": 59.7,
+          "underemployment": 12.7,
+          "critical": 41,
+          "informality": 60.3,
+          "informalSector": 27.1
+        },
+        {
+          "entity": "Coahuila",
+          "occupied": 1603004,
+          "unemployed": 56292,
+          "participation": 59.6,
+          "unemployment": 3.4,
+          "partial": 8,
+          "pressure": 6.5,
+          "salaried": 78.6,
+          "underemployment": 4.6,
+          "critical": 34.6,
+          "informality": 34.2,
+          "informalSector": 21.5
+        },
+        {
+          "entity": "Colima",
+          "occupied": 392491,
+          "unemployed": 6694,
+          "participation": 65.5,
+          "unemployment": 1.7,
+          "partial": 9.5,
+          "pressure": 3.7,
+          "salaried": 70.8,
+          "underemployment": 3.3,
+          "critical": 32.2,
+          "informality": 47.4,
+          "informalSector": 19.2
+        },
+        {
+          "entity": "Chiapas",
+          "occupied": 2173552,
+          "unemployed": 54510,
+          "participation": 53.5,
+          "unemployment": 2.4,
+          "partial": 7.9,
+          "pressure": 7.7,
+          "salaried": 46.3,
+          "underemployment": 8.2,
+          "critical": 52.8,
+          "informality": 75.3,
+          "informalSector": 29.3
+        },
+        {
+          "entity": "Chihuahua",
+          "occupied": 1818648,
+          "unemployed": 39969,
+          "participation": 58.4,
+          "unemployment": 2.2,
+          "partial": 6.5,
+          "pressure": 5,
+          "salaried": 76.1,
+          "underemployment": 4,
+          "critical": 33.7,
+          "informality": 34.9,
+          "informalSector": 16.3
+        },
+        {
+          "entity": "Ciudad de México",
+          "occupied": 4904507,
+          "unemployed": 203026,
+          "participation": 62.9,
+          "unemployment": 4,
+          "partial": 11.1,
+          "pressure": 8.6,
+          "salaried": 68,
+          "underemployment": 9.7,
+          "critical": 33.9,
+          "informality": 44.2,
+          "informalSector": 26.9
+        },
+        {
+          "entity": "Durango",
+          "occupied": 862340,
+          "unemployed": 28409,
+          "participation": 59.8,
+          "unemployment": 3.2,
+          "partial": 11.2,
+          "pressure": 6.6,
+          "salaried": 66.6,
+          "underemployment": 4,
+          "critical": 36.6,
+          "informality": 55.2,
+          "informalSector": 28.4
+        },
+        {
+          "entity": "Guanajuato",
+          "occupied": 2803253,
+          "unemployed": 91083,
+          "participation": 58,
+          "unemployment": 3.1,
+          "partial": 9.8,
+          "pressure": 5.7,
+          "salaried": 71.3,
+          "underemployment": 8,
+          "critical": 45.4,
+          "informality": 54.8,
+          "informalSector": 28.9
+        },
+        {
+          "entity": "Guerrero",
+          "occupied": 1510529,
+          "unemployed": 21442,
+          "participation": 56.9,
+          "unemployment": 1.4,
+          "partial": 10.4,
+          "pressure": 3.6,
+          "salaried": 50.3,
+          "underemployment": 7.1,
+          "critical": 39,
+          "informality": 76.4,
+          "informalSector": 43.2
+        },
+        {
+          "entity": "Hidalgo",
+          "occupied": 1468305,
+          "unemployed": 22474,
+          "participation": 59.3,
+          "unemployment": 1.5,
+          "partial": 11.5,
+          "pressure": 4.3,
+          "salaried": 60.9,
+          "underemployment": 9.5,
+          "critical": 42.8,
+          "informality": 71.2,
+          "informalSector": 38.4
+        },
+        {
+          "entity": "Jalisco",
+          "occupied": 3848036,
+          "unemployed": 62663,
+          "participation": 56.2,
+          "unemployment": 1.6,
+          "partial": 4.3,
+          "pressure": 2,
+          "salaried": 71.9,
+          "underemployment": 2.8,
+          "critical": 27.6,
+          "informality": 48.6,
+          "informalSector": 26.1
+        },
+        {
+          "entity": "Estado de México",
+          "occupied": 8132927,
+          "unemployed": 260341,
+          "participation": 57.2,
+          "unemployment": 3.1,
+          "partial": 6.2,
+          "pressure": 4.7,
+          "salaried": 66.5,
+          "underemployment": 4.6,
+          "critical": 44,
+          "informality": 55.4,
+          "informalSector": 36.6
+        },
+        {
+          "entity": "Michoacán",
+          "occupied": 2300928,
+          "unemployed": 41356,
+          "participation": 60.9,
+          "unemployment": 1.8,
+          "partial": 9.8,
+          "pressure": 4,
+          "salaried": 61.8,
+          "underemployment": 8.6,
+          "critical": 41.5,
+          "informality": 68,
+          "informalSector": 34.2
+        },
+        {
+          "entity": "Morelos",
+          "occupied": 895974,
+          "unemployed": 17560,
+          "participation": 56.4,
+          "unemployment": 1.9,
+          "partial": 5.9,
+          "pressure": 3,
+          "salaried": 63.6,
+          "underemployment": 2.7,
+          "critical": 42.5,
+          "informality": 63.6,
+          "informalSector": 31.1
+        },
+        {
+          "entity": "Nayarit",
+          "occupied": 659210,
+          "unemployed": 13740,
+          "participation": 66.7,
+          "unemployment": 2,
+          "partial": 11,
+          "pressure": 6,
+          "salaried": 62.5,
+          "underemployment": 9.3,
+          "critical": 33.5,
+          "informality": 57.8,
+          "informalSector": 28.8
+        },
+        {
+          "entity": "Nuevo León",
+          "occupied": 2919694,
+          "unemployed": 84638,
+          "participation": 60.5,
+          "unemployment": 2.8,
+          "partial": 7.8,
+          "pressure": 5.9,
+          "salaried": 76.5,
+          "underemployment": 4.3,
+          "critical": 23.4,
+          "informality": 34.9,
+          "informalSector": 21.4
+        },
+        {
+          "entity": "Oaxaca",
+          "occupied": 1827709,
+          "unemployed": 21381,
+          "participation": 58.2,
+          "unemployment": 1.2,
+          "partial": 13.5,
+          "pressure": 4.5,
+          "salaried": 44.1,
+          "underemployment": 15.7,
+          "critical": 35.2,
+          "informality": 79.9,
+          "informalSector": 42
+        },
+        {
+          "entity": "Puebla",
+          "occupied": 3070740,
+          "unemployed": 56384,
+          "participation": 61.4,
+          "unemployment": 1.8,
+          "partial": 7.4,
+          "pressure": 4.4,
+          "salaried": 60.2,
+          "underemployment": 6.2,
+          "critical": 46.2,
+          "informality": 70.9,
+          "informalSector": 36.1
+        },
+        {
+          "entity": "Querétaro",
+          "occupied": 1204083,
+          "unemployed": 26614,
+          "participation": 61,
+          "unemployment": 2.2,
+          "partial": 5.7,
+          "pressure": 2.6,
+          "salaried": 71,
+          "underemployment": 1,
+          "critical": 40.1,
+          "informality": 39,
+          "informalSector": 21.9
+        },
+        {
+          "entity": "Quintana Roo",
+          "occupied": 1010964,
+          "unemployed": 27309,
+          "participation": 66.7,
+          "unemployment": 2.6,
+          "partial": 8.9,
+          "pressure": 5.8,
+          "salaried": 68.8,
+          "underemployment": 6.2,
+          "critical": 35.1,
+          "informality": 42.4,
+          "informalSector": 21.5
+        },
+        {
+          "entity": "San Luis Potosí",
+          "occupied": 1281677,
+          "unemployed": 39954,
+          "participation": 57.3,
+          "unemployment": 3,
+          "partial": 11.8,
+          "pressure": 7.1,
+          "salaried": 65.7,
+          "underemployment": 10.1,
+          "critical": 35.7,
+          "informality": 55.7,
+          "informalSector": 27
+        },
+        {
+          "entity": "Sinaloa",
+          "occupied": 1409788,
+          "unemployed": 37480,
+          "participation": 58.3,
+          "unemployment": 2.6,
+          "partial": 11.4,
+          "pressure": 6.9,
+          "salaried": 68.3,
+          "underemployment": 12.7,
+          "critical": 28.5,
+          "informality": 48.7,
+          "informalSector": 24.2
+        },
+        {
+          "entity": "Sonora",
+          "occupied": 1405467,
+          "unemployed": 43745,
+          "participation": 60.6,
+          "unemployment": 3,
+          "partial": 10.3,
+          "pressure": 6.9,
+          "salaried": 70.2,
+          "underemployment": 5.8,
+          "critical": 32.7,
+          "informality": 42.7,
+          "informalSector": 21.1
+        },
+        {
+          "entity": "Tabasco",
+          "occupied": 1105013,
+          "unemployed": 40415,
+          "participation": 57.5,
+          "unemployment": 3.5,
+          "partial": 14.3,
+          "pressure": 9.2,
+          "salaried": 63.2,
+          "underemployment": 13.6,
+          "critical": 37,
+          "informality": 66.2,
+          "informalSector": 36.1
+        },
+        {
+          "entity": "Tamaulipas",
+          "occupied": 1669623,
+          "unemployed": 45886,
+          "participation": 58.9,
+          "unemployment": 2.7,
+          "partial": 8.1,
+          "pressure": 5.1,
+          "salaried": 71.6,
+          "underemployment": 6.2,
+          "critical": 46.1,
+          "informality": 44.3,
+          "informalSector": 24.7
+        },
+        {
+          "entity": "Tlaxcala",
+          "occupied": 655654,
+          "unemployed": 16996,
+          "participation": 60.5,
+          "unemployment": 2.5,
+          "partial": 8.9,
+          "pressure": 5.5,
+          "salaried": 62.9,
+          "underemployment": 9.5,
+          "critical": 45.8,
+          "informality": 71.2,
+          "informalSector": 42.5
+        },
+        {
+          "entity": "Veracruz",
+          "occupied": 3345424,
+          "unemployed": 79734,
+          "participation": 53.3,
+          "unemployment": 2.3,
+          "partial": 11.7,
+          "pressure": 4.3,
+          "salaried": 59.8,
+          "underemployment": 6.5,
+          "critical": 44.3,
+          "informality": 68.9,
+          "informalSector": 32.4
+        },
+        {
+          "entity": "Yucatán",
+          "occupied": 1242392,
+          "unemployed": 19527,
+          "participation": 64.3,
+          "unemployment": 1.5,
+          "partial": 11.6,
+          "pressure": 4.5,
+          "salaried": 66.2,
+          "underemployment": 6.3,
+          "critical": 37.9,
+          "informality": 59.3,
+          "informalSector": 31.5
+        },
+        {
+          "entity": "Zacatecas",
+          "occupied": 652167,
+          "unemployed": 19907,
+          "participation": 52.1,
+          "unemployment": 3,
+          "partial": 10.6,
+          "pressure": 5.2,
+          "salaried": 64.6,
+          "underemployment": 6.4,
+          "critical": 44.9,
+          "informality": 60.8,
+          "informalSector": 25.2
+        }
+      ]
+    },
+    {
+      "quarter": 2,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_08.pdf#page=13",
+      "rows": [
+        {
+          "entity": "México (nacional)",
+          "occupied": 60040094,
+          "unemployed": 1636604,
+          "participation": 59.1,
+          "unemployment": 2.7,
+          "partial": 9.3,
+          "pressure": 5.5,
+          "salaried": 66,
+          "underemployment": 6.9,
+          "critical": 37.7,
+          "informality": 55.1,
+          "informalSector": 30.2
+        },
+        {
+          "entity": "Aguascalientes",
+          "occupied": 711129,
+          "unemployed": 19152,
+          "participation": 59.7,
+          "unemployment": 2.6,
+          "partial": 7.4,
+          "pressure": 4.7,
+          "salaried": 75.1,
+          "underemployment": 3.6,
+          "critical": 31.8,
+          "informality": 42.5,
+          "informalSector": 22.4
+        },
+        {
+          "entity": "Baja California",
+          "occupied": 1798778,
+          "unemployed": 53772,
+          "participation": 59.4,
+          "unemployment": 2.9,
+          "partial": 6.3,
+          "pressure": 3.7,
+          "salaried": 72.6,
+          "underemployment": 1.5,
+          "critical": 41.8,
+          "informality": 36.2,
+          "informalSector": 18.8
+        },
+        {
+          "entity": "Baja California Sur",
+          "occupied": 500048,
+          "unemployed": 11616,
+          "participation": 66.7,
+          "unemployment": 2.3,
+          "partial": 10.2,
+          "pressure": 6.2,
+          "salaried": 74.7,
+          "underemployment": 8.4,
+          "critical": 22.8,
+          "informality": 39.6,
+          "informalSector": 19.8
+        },
+        {
+          "entity": "Campeche",
+          "occupied": 434186,
+          "unemployed": 12234,
+          "participation": 59.7,
+          "unemployment": 2.7,
+          "partial": 12.2,
+          "pressure": 8.8,
+          "salaried": 59.6,
+          "underemployment": 13.4,
+          "critical": 41.6,
+          "informality": 61.4,
+          "informalSector": 29.4
+        },
+        {
+          "entity": "Coahuila",
+          "occupied": 1572870,
+          "unemployed": 61191,
+          "participation": 60.2,
+          "unemployment": 3.7,
+          "partial": 8.7,
+          "pressure": 6.8,
+          "salaried": 77.7,
+          "underemployment": 4.5,
+          "critical": 35,
+          "informality": 35.5,
+          "informalSector": 22.3
+        },
+        {
+          "entity": "Colima",
+          "occupied": 398610,
+          "unemployed": 6405,
+          "participation": 65.5,
+          "unemployment": 1.6,
+          "partial": 8.7,
+          "pressure": 4.4,
+          "salaried": 70.5,
+          "underemployment": 4,
+          "critical": 31.2,
+          "informality": 46.2,
+          "informalSector": 18.3
+        },
+        {
+          "entity": "Chiapas",
+          "occupied": 2218580,
+          "unemployed": 49934,
+          "participation": 54.1,
+          "unemployment": 2.2,
+          "partial": 7.2,
+          "pressure": 5.1,
+          "salaried": 47.7,
+          "underemployment": 5.7,
+          "critical": 50.5,
+          "informality": 76.9,
+          "informalSector": 32
+        },
+        {
+          "entity": "Chihuahua",
+          "occupied": 1851002,
+          "unemployed": 50891,
+          "participation": 60.3,
+          "unemployment": 2.7,
+          "partial": 7.1,
+          "pressure": 6.3,
+          "salaried": 76.4,
+          "underemployment": 4.7,
+          "critical": 35.2,
+          "informality": 35.1,
+          "informalSector": 15.5
+        },
+        {
+          "entity": "Ciudad de México",
+          "occupied": 4873434,
+          "unemployed": 212709,
+          "participation": 62.9,
+          "unemployment": 4.2,
+          "partial": 11.4,
+          "pressure": 9.3,
+          "salaried": 67.9,
+          "underemployment": 9.7,
+          "critical": 33.6,
+          "informality": 45.3,
+          "informalSector": 27.9
+        },
+        {
+          "entity": "Durango",
+          "occupied": 878505,
+          "unemployed": 26356,
+          "participation": 60.7,
+          "unemployment": 2.9,
+          "partial": 11.2,
+          "pressure": 6.8,
+          "salaried": 66.4,
+          "underemployment": 5.4,
+          "critical": 37.1,
+          "informality": 55.5,
+          "informalSector": 29
+        },
+        {
+          "entity": "Guanajuato",
+          "occupied": 2936908,
+          "unemployed": 97267,
+          "participation": 60.7,
+          "unemployment": 3.2,
+          "partial": 10,
+          "pressure": 6.9,
+          "salaried": 69.7,
+          "underemployment": 9.9,
+          "critical": 43.2,
+          "informality": 54.8,
+          "informalSector": 28.6
+        },
+        {
+          "entity": "Guerrero",
+          "occupied": 1542295,
+          "unemployed": 17722,
+          "participation": 58.1,
+          "unemployment": 1.1,
+          "partial": 10.7,
+          "pressure": 5.2,
+          "salaried": 47,
+          "underemployment": 10.8,
+          "critical": 36.1,
+          "informality": 77.6,
+          "informalSector": 42.9
+        },
+        {
+          "entity": "Hidalgo",
+          "occupied": 1476369,
+          "unemployed": 33244,
+          "participation": 58.9,
+          "unemployment": 2.2,
+          "partial": 12.1,
+          "pressure": 4.8,
+          "salaried": 61.8,
+          "underemployment": 8.6,
+          "critical": 41.2,
+          "informality": 72,
+          "informalSector": 39.2
+        },
+        {
+          "entity": "Jalisco",
+          "occupied": 3822914,
+          "unemployed": 95178,
+          "participation": 56.4,
+          "unemployment": 2.4,
+          "partial": 5.7,
+          "pressure": 3.1,
+          "salaried": 71.5,
+          "underemployment": 1.8,
+          "critical": 25.4,
+          "informality": 46.5,
+          "informalSector": 24.9
+        },
+        {
+          "entity": "Estado de México",
+          "occupied": 8102275,
+          "unemployed": 256251,
+          "participation": 57.4,
+          "unemployment": 3.1,
+          "partial": 6.5,
+          "pressure": 4.3,
+          "salaried": 66.6,
+          "underemployment": 4.3,
+          "critical": 44.5,
+          "informality": 55.3,
+          "informalSector": 38.6
+        },
+        {
+          "entity": "Michoacán",
+          "occupied": 2218946,
+          "unemployed": 40099,
+          "participation": 59.4,
+          "unemployment": 1.8,
+          "partial": 10.5,
+          "pressure": 4.6,
+          "salaried": 62.8,
+          "underemployment": 10.7,
+          "critical": 41.4,
+          "informality": 71.3,
+          "informalSector": 37.9
+        },
+        {
+          "entity": "Morelos",
+          "occupied": 920190,
+          "unemployed": 15680,
+          "participation": 57.6,
+          "unemployment": 1.7,
+          "partial": 6.3,
+          "pressure": 3.3,
+          "salaried": 64.5,
+          "underemployment": 5.1,
+          "critical": 43.9,
+          "informality": 67.2,
+          "informalSector": 34.9
+        },
+        {
+          "entity": "Nayarit",
+          "occupied": 668986,
+          "unemployed": 16541,
+          "participation": 66.7,
+          "unemployment": 2.4,
+          "partial": 12.4,
+          "pressure": 6.3,
+          "salaried": 62.7,
+          "underemployment": 10.5,
+          "critical": 31.7,
+          "informality": 58.9,
+          "informalSector": 27.5
+        },
+        {
+          "entity": "Nuevo León",
+          "occupied": 2966006,
+          "unemployed": 77218,
+          "participation": 60.7,
+          "unemployment": 2.5,
+          "partial": 7.8,
+          "pressure": 5.1,
+          "salaried": 78.3,
+          "underemployment": 3.5,
+          "critical": 23.4,
+          "informality": 34.8,
+          "informalSector": 20.4
+        },
+        {
+          "entity": "Oaxaca",
+          "occupied": 1936523,
+          "unemployed": 15534,
+          "participation": 61.2,
+          "unemployment": 0.8,
+          "partial": 13.8,
+          "pressure": 3.5,
+          "salaried": 42.3,
+          "underemployment": 11.5,
+          "critical": 32.8,
+          "informality": 80.1,
+          "informalSector": 43.2
+        },
+        {
+          "entity": "Puebla",
+          "occupied": 3111161,
+          "unemployed": 57052,
+          "participation": 61.2,
+          "unemployment": 1.8,
+          "partial": 8.4,
+          "pressure": 4.9,
+          "salaried": 62,
+          "underemployment": 6.4,
+          "critical": 45.7,
+          "informality": 70.3,
+          "informalSector": 35.6
+        },
+        {
+          "entity": "Querétaro",
+          "occupied": 1217940,
+          "unemployed": 28618,
+          "participation": 60.8,
+          "unemployment": 2.3,
+          "partial": 6.1,
+          "pressure": 3.2,
+          "salaried": 72.6,
+          "underemployment": 1.4,
+          "critical": 36.6,
+          "informality": 39.2,
+          "informalSector": 20.9
+        },
+        {
+          "entity": "Quintana Roo",
+          "occupied": 1025532,
+          "unemployed": 25427,
+          "participation": 66.4,
+          "unemployment": 2.4,
+          "partial": 9,
+          "pressure": 5.7,
+          "salaried": 70.3,
+          "underemployment": 5.7,
+          "critical": 34.6,
+          "informality": 45,
+          "informalSector": 23.7
+        },
+        {
+          "entity": "San Luis Potosí",
+          "occupied": 1329458,
+          "unemployed": 43437,
+          "participation": 60,
+          "unemployment": 3.2,
+          "partial": 12.5,
+          "pressure": 6.8,
+          "salaried": 67.4,
+          "underemployment": 10.5,
+          "critical": 34.2,
+          "informality": 54.9,
+          "informalSector": 25.6
+        },
+        {
+          "entity": "Sinaloa",
+          "occupied": 1405556,
+          "unemployed": 44420,
+          "participation": 57.8,
+          "unemployment": 3.1,
+          "partial": 13.6,
+          "pressure": 7.4,
+          "salaried": 66.8,
+          "underemployment": 13.8,
+          "critical": 26.9,
+          "informality": 49,
+          "informalSector": 26.6
+        },
+        {
+          "entity": "Sonora",
+          "occupied": 1469932,
+          "unemployed": 41769,
+          "participation": 62.7,
+          "unemployment": 2.8,
+          "partial": 10.1,
+          "pressure": 6.9,
+          "salaried": 70.1,
+          "underemployment": 6.6,
+          "critical": 33.7,
+          "informality": 43.9,
+          "informalSector": 22.2
+        },
+        {
+          "entity": "Tabasco",
+          "occupied": 1085768,
+          "unemployed": 45640,
+          "participation": 57.5,
+          "unemployment": 4,
+          "partial": 15.1,
+          "pressure": 10.3,
+          "salaried": 63.2,
+          "underemployment": 15,
+          "critical": 35.6,
+          "informality": 66.2,
+          "informalSector": 35
+        },
+        {
+          "entity": "Tamaulipas",
+          "occupied": 1648786,
+          "unemployed": 54149,
+          "participation": 58.4,
+          "unemployment": 3.2,
+          "partial": 9.8,
+          "pressure": 6.3,
+          "salaried": 71.6,
+          "underemployment": 7.1,
+          "critical": 44.5,
+          "informality": 44.4,
+          "informalSector": 25.4
+        },
+        {
+          "entity": "Tlaxcala",
+          "occupied": 670569,
+          "unemployed": 23798,
+          "participation": 61.8,
+          "unemployment": 3.4,
+          "partial": 10.4,
+          "pressure": 6.9,
+          "salaried": 64.2,
+          "underemployment": 9.3,
+          "critical": 44.8,
+          "informality": 72,
+          "informalSector": 41.7
+        },
+        {
+          "entity": "Veracruz",
+          "occupied": 3310652,
+          "unemployed": 64397,
+          "participation": 52.2,
+          "unemployment": 1.9,
+          "partial": 11.1,
+          "pressure": 4.2,
+          "salaried": 59.9,
+          "underemployment": 8,
+          "critical": 40.9,
+          "informality": 69.1,
+          "informalSector": 34.5
+        },
+        {
+          "entity": "Yucatán",
+          "occupied": 1255687,
+          "unemployed": 21876,
+          "participation": 64.1,
+          "unemployment": 1.7,
+          "partial": 11.5,
+          "pressure": 5.1,
+          "salaried": 65.8,
+          "underemployment": 7.1,
+          "critical": 36.5,
+          "informality": 59.1,
+          "informalSector": 31.6
+        },
+        {
+          "entity": "Zacatecas",
+          "occupied": 680499,
+          "unemployed": 17027,
+          "participation": 54,
+          "unemployment": 2.4,
+          "partial": 11.5,
+          "pressure": 5.1,
+          "salaried": 63.1,
+          "underemployment": 8.1,
+          "critical": 42.3,
+          "informality": 61.2,
+          "informalSector": 26.6
+        }
+      ]
+    },
+    {
+      "quarter": 3,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_11.pdf#page=13",
+      "rows": [
+        {
+          "entity": "México (nacional)",
+          "occupied": 60162442,
+          "unemployed": 1800080,
+          "participation": 59,
+          "unemployment": 2.9,
+          "partial": 9.2,
+          "pressure": 5.7,
+          "salaried": 65.8,
+          "underemployment": 6.9,
+          "critical": 37.7,
+          "informality": 55,
+          "informalSector": 30.3
+        },
+        {
+          "entity": "Aguascalientes",
+          "occupied": 711879,
+          "unemployed": 20742,
+          "participation": 59.8,
+          "unemployment": 2.8,
+          "partial": 7.1,
+          "pressure": 5.2,
+          "salaried": 75.6,
+          "underemployment": 4,
+          "critical": 32.8,
+          "informality": 42,
+          "informalSector": 24.1
+        },
+        {
+          "entity": "Baja California",
+          "occupied": 1838142,
+          "unemployed": 63700,
+          "participation": 59.2,
+          "unemployment": 3.3,
+          "partial": 6.7,
+          "pressure": 4.4,
+          "salaried": 72.3,
+          "underemployment": 2.1,
+          "critical": 39.3,
+          "informality": 36,
+          "informalSector": 19.4
+        },
+        {
+          "entity": "Baja California Sur",
+          "occupied": 498956,
+          "unemployed": 14298,
+          "participation": 66.3,
+          "unemployment": 2.8,
+          "partial": 10,
+          "pressure": 6.6,
+          "salaried": 73.6,
+          "underemployment": 7.9,
+          "critical": 21.7,
+          "informality": 38.7,
+          "informalSector": 20.9
+        },
+        {
+          "entity": "Campeche",
+          "occupied": 440239,
+          "unemployed": 12571,
+          "participation": 58.8,
+          "unemployment": 2.8,
+          "partial": 11.1,
+          "pressure": 7.4,
+          "salaried": 59.9,
+          "underemployment": 10.1,
+          "critical": 42.5,
+          "informality": 60.9,
+          "informalSector": 27.4
+        },
+        {
+          "entity": "Coahuila",
+          "occupied": 1532908,
+          "unemployed": 54244,
+          "participation": 58.7,
+          "unemployment": 3.4,
+          "partial": 8.2,
+          "pressure": 7,
+          "salaried": 77.6,
+          "underemployment": 4.1,
+          "critical": 34.8,
+          "informality": 34.8,
+          "informalSector": 21.8
+        },
+        {
+          "entity": "Colima",
+          "occupied": 406087,
+          "unemployed": 6707,
+          "participation": 65.7,
+          "unemployment": 1.6,
+          "partial": 9.3,
+          "pressure": 3.9,
+          "salaried": 70.6,
+          "underemployment": 4.1,
+          "critical": 31.1,
+          "informality": 48,
+          "informalSector": 18.8
+        },
+        {
+          "entity": "Chiapas",
+          "occupied": 2255582,
+          "unemployed": 52074,
+          "participation": 54.7,
+          "unemployment": 2.3,
+          "partial": 7.4,
+          "pressure": 7.2,
+          "salaried": 48.7,
+          "underemployment": 8.7,
+          "critical": 48.7,
+          "informality": 77.4,
+          "informalSector": 31.6
+        },
+        {
+          "entity": "Chihuahua",
+          "occupied": 1868968,
+          "unemployed": 46594,
+          "participation": 60.5,
+          "unemployment": 2.4,
+          "partial": 7.3,
+          "pressure": 6.7,
+          "salaried": 75.5,
+          "underemployment": 5,
+          "critical": 32.9,
+          "informality": 35.9,
+          "informalSector": 16.7
+        },
+        {
+          "entity": "Ciudad de México",
+          "occupied": 4965998,
+          "unemployed": 224396,
+          "participation": 63.9,
+          "unemployment": 4.3,
+          "partial": 11.1,
+          "pressure": 8.9,
+          "salaried": 68.4,
+          "underemployment": 10.2,
+          "critical": 32.9,
+          "informality": 44.6,
+          "informalSector": 27.7
+        },
+        {
+          "entity": "Durango",
+          "occupied": 854704,
+          "unemployed": 33776,
+          "participation": 60.2,
+          "unemployment": 3.8,
+          "partial": 10,
+          "pressure": 7.5,
+          "salaried": 67.2,
+          "underemployment": 4.5,
+          "critical": 37.6,
+          "informality": 55.9,
+          "informalSector": 28.1
+        },
+        {
+          "entity": "Guanajuato",
+          "occupied": 2997021,
+          "unemployed": 110955,
+          "participation": 61.6,
+          "unemployment": 3.6,
+          "partial": 11.6,
+          "pressure": 6.5,
+          "salaried": 69.8,
+          "underemployment": 10.7,
+          "critical": 43.2,
+          "informality": 53.6,
+          "informalSector": 30.1
+        },
+        {
+          "entity": "Guerrero",
+          "occupied": 1600589,
+          "unemployed": 17409,
+          "participation": 61.2,
+          "unemployment": 1.1,
+          "partial": 12.8,
+          "pressure": 5,
+          "salaried": 42.5,
+          "underemployment": 10.6,
+          "critical": 32.9,
+          "informality": 79.1,
+          "informalSector": 41.3
+        },
+        {
+          "entity": "Hidalgo",
+          "occupied": 1528737,
+          "unemployed": 36654,
+          "participation": 59.9,
+          "unemployment": 2.3,
+          "partial": 12.6,
+          "pressure": 4.8,
+          "salaried": 59.4,
+          "underemployment": 9.2,
+          "critical": 42.7,
+          "informality": 71.7,
+          "informalSector": 39.7
+        },
+        {
+          "entity": "Jalisco",
+          "occupied": 3743373,
+          "unemployed": 90418,
+          "participation": 55.1,
+          "unemployment": 2.4,
+          "partial": 5.1,
+          "pressure": 3,
+          "salaried": 71.2,
+          "underemployment": 1.2,
+          "critical": 24.9,
+          "informality": 48.5,
+          "informalSector": 25.8
+        },
+        {
+          "entity": "Estado de México",
+          "occupied": 8109802,
+          "unemployed": 269412,
+          "participation": 57.3,
+          "unemployment": 3.2,
+          "partial": 6.4,
+          "pressure": 4.4,
+          "salaried": 66.6,
+          "underemployment": 3.9,
+          "critical": 45,
+          "informality": 55.3,
+          "informalSector": 38.1
+        },
+        {
+          "entity": "Michoacán",
+          "occupied": 2212568,
+          "unemployed": 40976,
+          "participation": 59.3,
+          "unemployment": 1.8,
+          "partial": 10.1,
+          "pressure": 3.9,
+          "salaried": 62.9,
+          "underemployment": 10.5,
+          "critical": 39.1,
+          "informality": 70.6,
+          "informalSector": 35.3
+        },
+        {
+          "entity": "Morelos",
+          "occupied": 910412,
+          "unemployed": 12762,
+          "participation": 56.6,
+          "unemployment": 1.4,
+          "partial": 6.2,
+          "pressure": 2.9,
+          "salaried": 64.9,
+          "underemployment": 3,
+          "critical": 43.8,
+          "informality": 65.8,
+          "informalSector": 33.6
+        },
+        {
+          "entity": "Nayarit",
+          "occupied": 670017,
+          "unemployed": 21903,
+          "participation": 66.5,
+          "unemployment": 3.2,
+          "partial": 13,
+          "pressure": 6.3,
+          "salaried": 60.8,
+          "underemployment": 9.5,
+          "critical": 29.4,
+          "informality": 60,
+          "informalSector": 29.7
+        },
+        {
+          "entity": "Nuevo León",
+          "occupied": 3017879,
+          "unemployed": 89937,
+          "participation": 61.1,
+          "unemployment": 2.9,
+          "partial": 7.6,
+          "pressure": 5.3,
+          "salaried": 78.2,
+          "underemployment": 3.1,
+          "critical": 23.4,
+          "informality": 35,
+          "informalSector": 20.8
+        },
+        {
+          "entity": "Oaxaca",
+          "occupied": 1841735,
+          "unemployed": 25665,
+          "participation": 58.2,
+          "unemployment": 1.4,
+          "partial": 13.8,
+          "pressure": 4.5,
+          "salaried": 42.6,
+          "underemployment": 13.2,
+          "critical": 32.2,
+          "informality": 80.6,
+          "informalSector": 41.5
+        },
+        {
+          "entity": "Puebla",
+          "occupied": 3147325,
+          "unemployed": 65874,
+          "participation": 61.4,
+          "unemployment": 2.1,
+          "partial": 7.5,
+          "pressure": 4.4,
+          "salaried": 61.9,
+          "underemployment": 5.9,
+          "critical": 47.7,
+          "informality": 69.7,
+          "informalSector": 36.4
+        },
+        {
+          "entity": "Querétaro",
+          "occupied": 1276356,
+          "unemployed": 29308,
+          "participation": 62.1,
+          "unemployment": 2.2,
+          "partial": 5.5,
+          "pressure": 2.8,
+          "salaried": 71.5,
+          "underemployment": 1.1,
+          "critical": 39.9,
+          "informality": 39.1,
+          "informalSector": 21.6
+        },
+        {
+          "entity": "Quintana Roo",
+          "occupied": 1051532,
+          "unemployed": 37776,
+          "participation": 66.8,
+          "unemployment": 3.5,
+          "partial": 10,
+          "pressure": 7.1,
+          "salaried": 70.4,
+          "underemployment": 7.5,
+          "critical": 34.1,
+          "informality": 44,
+          "informalSector": 23.2
+        },
+        {
+          "entity": "San Luis Potosí",
+          "occupied": 1339344,
+          "unemployed": 43707,
+          "participation": 60.6,
+          "unemployment": 3.2,
+          "partial": 11.2,
+          "pressure": 5.8,
+          "salaried": 66.7,
+          "underemployment": 8.7,
+          "critical": 35.4,
+          "informality": 55.7,
+          "informalSector": 27
+        },
+        {
+          "entity": "Sinaloa",
+          "occupied": 1365381,
+          "unemployed": 51345,
+          "participation": 55.7,
+          "unemployment": 3.6,
+          "partial": 13.1,
+          "pressure": 8.6,
+          "salaried": 65.5,
+          "underemployment": 15.6,
+          "critical": 25.9,
+          "informality": 47.6,
+          "informalSector": 25.2
+        },
+        {
+          "entity": "Sonora",
+          "occupied": 1428558,
+          "unemployed": 64225,
+          "participation": 61.1,
+          "unemployment": 4.3,
+          "partial": 11.5,
+          "pressure": 8.4,
+          "salaried": 70,
+          "underemployment": 7,
+          "critical": 32,
+          "informality": 44,
+          "informalSector": 22
+        },
+        {
+          "entity": "Tabasco",
+          "occupied": 1090987,
+          "unemployed": 47893,
+          "participation": 57.9,
+          "unemployment": 4.2,
+          "partial": 14.7,
+          "pressure": 10.4,
+          "salaried": 64.3,
+          "underemployment": 14.1,
+          "critical": 38.1,
+          "informality": 66.1,
+          "informalSector": 37.1
+        },
+        {
+          "entity": "Tamaulipas",
+          "occupied": 1607560,
+          "unemployed": 46927,
+          "participation": 56.3,
+          "unemployment": 2.8,
+          "partial": 8.2,
+          "pressure": 5.1,
+          "salaried": 72.5,
+          "underemployment": 5.8,
+          "critical": 44.7,
+          "informality": 43.2,
+          "informalSector": 24
+        },
+        {
+          "entity": "Tlaxcala",
+          "occupied": 662643,
+          "unemployed": 25076,
+          "participation": 60.3,
+          "unemployment": 3.6,
+          "partial": 9.6,
+          "pressure": 7,
+          "salaried": 63.6,
+          "underemployment": 10,
+          "critical": 45.3,
+          "informality": 69.1,
+          "informalSector": 41.3
+        },
+        {
+          "entity": "Veracruz",
+          "occupied": 3227555,
+          "unemployed": 100444,
+          "participation": 52,
+          "unemployment": 3,
+          "partial": 12,
+          "pressure": 5.3,
+          "salaried": 59.7,
+          "underemployment": 7.6,
+          "critical": 43.1,
+          "informality": 70.1,
+          "informalSector": 36.3
+        },
+        {
+          "entity": "Yucatán",
+          "occupied": 1272007,
+          "unemployed": 25673,
+          "participation": 63.9,
+          "unemployment": 2,
+          "partial": 11.3,
+          "pressure": 5.6,
+          "salaried": 64.9,
+          "underemployment": 8.3,
+          "critical": 37.1,
+          "informality": 59,
+          "informalSector": 31.1
+        },
+        {
+          "entity": "Zacatecas",
+          "occupied": 687598,
+          "unemployed": 16639,
+          "participation": 53.9,
+          "unemployment": 2.4,
+          "partial": 10.4,
+          "pressure": 5,
+          "salaried": 62.5,
+          "underemployment": 7,
+          "critical": 44.9,
+          "informality": 60.4,
+          "informalSector": 25.4
+        }
+      ]
+    }
+  ],
+  "salary": [
+    {
+      "number": 3,
+      "occupation": "Operación de buldócer o traxcavo",
+      "general": 380.74,
+      "border": 440.87
+    },
+    {
+      "number": 5,
+      "occupation": "Preparación de bebidas en cantina",
+      "general": 333.52,
+      "border": 440.87
+    },
+    {
+      "number": 6,
+      "occupation": "Carpintería de obra negra",
+      "general": 363.44,
+      "border": 440.87
+    },
+    {
+      "number": 7,
+      "occupation": "Carpintería de muebles",
+      "general": 357.45,
+      "border": 440.87
+    },
+    {
+      "number": 8,
+      "occupation": "Cocina mayor en restaurantes y fondas",
+      "general": 368.05,
+      "border": 440.87
+    },
+    {
+      "number": 9,
+      "occupation": "Fabricación y reparación de colchones",
+      "general": 336.83,
+      "border": 440.87
+    },
+    {
+      "number": 10,
+      "occupation": "Colocación de mosaicos y azulejos",
+      "general": 356.19,
+      "border": 440.87
+    },
+    {
+      "number": 11,
+      "occupation": "Yesería en construcción",
+      "general": 339.2,
+      "border": 440.87
+    },
+    {
+      "number": 12,
+      "occupation": "Corte de materiales en fabricación de calzado",
+      "general": 330.31,
+      "border": 440.87
+    },
+    {
+      "number": 13,
+      "occupation": "Costura de ropa en talleres o fábricas",
+      "general": 326.38,
+      "border": 440.87
+    },
+    {
+      "number": 14,
+      "occupation": "Costura de ropa a domicilio",
+      "general": 334.94,
+      "border": 440.87
+    },
+    {
+      "number": 15,
+      "occupation": "Acomodo de automóviles en estacionamientos",
+      "general": 341.42,
+      "border": 440.87
+    },
+    {
+      "number": 16,
+      "occupation": "Conducción de camiones de carga",
+      "general": 370.9,
+      "border": 440.87
+    },
+    {
+      "number": 17,
+      "occupation": "Conducción de camionetas de carga",
+      "general": 360.39,
+      "border": 440.87
+    },
+    {
+      "number": 18,
+      "occupation": "Operación de vehículos con grúa",
+      "general": 346.67,
+      "border": 440.87
+    },
+    {
+      "number": 19,
+      "occupation": "Operación de draga",
+      "general": 384.25,
+      "border": 440.87
+    },
+    {
+      "number": 20,
+      "occupation": "Ebanistería de muebles",
+      "general": 362.61,
+      "border": 440.87
+    },
+    {
+      "number": 21,
+      "occupation": "Instalaciones eléctricas",
+      "general": 356.19,
+      "border": 440.87
+    },
+    {
+      "number": 22,
+      "occupation": "Electricidad automotriz",
+      "general": 359.63,
+      "border": 440.87
+    },
+    {
+      "number": 23,
+      "occupation": "Reparación de motores y generadores eléctricos",
+      "general": 346.67,
+      "border": 440.87
+    },
+    {
+      "number": 24,
+      "occupation": "Personal de anaqueles de autoservicio",
+      "general": 320.32,
+      "border": 440.87
+    },
+    {
+      "number": 25,
+      "occupation": "Encargado de almacén o bodega",
+      "general": 331.76,
+      "border": 440.87
+    },
+    {
+      "number": 26,
+      "occupation": "Dependiente de ferretería",
+      "general": 338.38,
+      "border": 440.87
+    },
+    {
+      "number": 27,
+      "occupation": "Operación de calderas de vapor",
+      "general": 349.22,
+      "border": 440.87
+    },
+    {
+      "number": 28,
+      "occupation": "Despacho de gasolina",
+      "general": 326.38,
+      "border": 440.87
+    },
+    {
+      "number": 29,
+      "occupation": "Herrería",
+      "general": 351.59,
+      "border": 440.87
+    },
+    {
+      "number": 30,
+      "occupation": "Hojalatería automotriz",
+      "general": 357.45,
+      "border": 440.87
+    },
+    {
+      "number": 31,
+      "occupation": "Trabajo agrícola y jornalero",
+      "general": 356.16,
+      "border": 440.87
+    },
+    {
+      "number": 32,
+      "occupation": "Lubricación de vehículos",
+      "general": 328.83,
+      "border": 440.87
+    },
+    {
+      "number": 33,
+      "occupation": "Manejo de granja avícola",
+      "general": 316.85,
+      "border": 440.87
+    },
+    {
+      "number": 34,
+      "occupation": "Operación de maquinaria agrícola",
+      "general": 365.24,
+      "border": 440.87
+    },
+    {
+      "number": 35,
+      "occupation": "Operación de máquinas para madera",
+      "general": 349.22,
+      "border": 440.87
+    },
+    {
+      "number": 36,
+      "occupation": "Mecánica de automóviles y camiones",
+      "general": 375.35,
+      "border": 440.87
+    },
+    {
+      "number": 37,
+      "occupation": "Montaje de calzado",
+      "general": 330.31,
+      "border": 440.87
+    },
+    {
+      "number": 38,
+      "occupation": "Peluquería y servicios de belleza",
+      "general": 341.42,
+      "border": 440.87
+    },
+    {
+      "number": 39,
+      "occupation": "Pintura automotriz",
+      "general": 351.59,
+      "border": 440.87
+    },
+    {
+      "number": 40,
+      "occupation": "Pintura de inmuebles",
+      "general": 349.22,
+      "border": 440.87
+    },
+    {
+      "number": 41,
+      "occupation": "Planchado a máquina en lavanderías",
+      "general": 326.84,
+      "border": 440.87
+    },
+    {
+      "number": 42,
+      "occupation": "Plomería sanitaria",
+      "general": 349.84,
+      "border": 440.87
+    },
+    {
+      "number": 43,
+      "occupation": "Reparación de aparatos electrónicos",
+      "general": 362.61,
+      "border": 440.87
+    },
+    {
+      "number": 44,
+      "occupation": "Limpieza de habitaciones de hotel",
+      "general": 320.32,
+      "border": 440.87
+    },
+    {
+      "number": 45,
+      "occupation": "Mostrador de refacciones automotrices",
+      "general": 331.76,
+      "border": 440.87
+    },
+    {
+      "number": 46,
+      "occupation": "Reparación de electrodomésticos",
+      "general": 345.36,
+      "border": 440.87
+    },
+    {
+      "number": 47,
+      "occupation": "Reportería en prensa diaria impresa",
+      "general": 705.46,
+      "border": 705.46
+    },
+    {
+      "number": 48,
+      "occupation": "Fotoperiodismo en prensa diaria impresa",
+      "general": 705.46,
+      "border": 705.46
+    },
+    {
+      "number": 49,
+      "occupation": "Repostería y pastelería",
+      "general": 363.44,
+      "border": 440.87
+    },
+    {
+      "number": 50,
+      "occupation": "Sastrería a domicilio",
+      "general": 365.24,
+      "border": 440.87
+    },
+    {
+      "number": 51,
+      "occupation": "Secretaría auxiliar",
+      "general": 374.6,
+      "border": 440.87
+    },
+    {
+      "number": 52,
+      "occupation": "Soldadura con soplete o arco eléctrico",
+      "general": 359.63,
+      "border": 440.87
+    },
+    {
+      "number": 53,
+      "occupation": "Carnicería de mostrador",
+      "general": 341.42,
+      "border": 440.87
+    },
+    {
+      "number": 54,
+      "occupation": "Tapicería de interiores de vehículos",
+      "general": 346.67,
+      "border": 440.87
+    },
+    {
+      "number": 55,
+      "occupation": "Tapicería de muebles",
+      "general": 346.67,
+      "border": 440.87
+    },
+    {
+      "number": 56,
+      "occupation": "Trabajo remunerado del hogar",
+      "general": 342.47,
+      "border": 440.87
+    },
+    {
+      "number": 57,
+      "occupation": "Trabajo social de nivel técnico",
+      "general": 405.82,
+      "border": 440.87
+    },
+    {
+      "number": 58,
+      "occupation": "Ordeña mecánica",
+      "general": 320.32,
+      "border": 440.87
+    },
+    {
+      "number": 59,
+      "occupation": "Vigilancia nocturna (velador)",
+      "general": 326.38,
+      "border": 440.87
+    },
+    {
+      "number": 60,
+      "occupation": "Venta de aparatos domésticos en piso",
+      "general": 334.94,
+      "border": 440.87
+    },
+    {
+      "number": 61,
+      "occupation": "Reparación de calzado",
+      "general": 330.31,
+      "border": 440.87
+    }
+  ],
+  "competency": [
+    {
+      "doc": 1,
+      "number": 1,
+      "occupation": "Administración de operaciones de autotransporte",
+      "context": "logística, gestión operativa y administración",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 2,
+      "occupation": "Higiene alimentaria en hospitales",
+      "context": "servicios de alimentación hospitalaria",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 3,
+      "occupation": "Limpieza de superficies especiales",
+      "context": "servicios de mantenimiento y limpieza",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 4,
+      "occupation": "Comercialización de gas natural residencial",
+      "context": "atención comercial de servicios",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 11,
+      "occupation": "Corte industrial para semiconductores",
+      "context": "manufactura electrónica",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 12,
+      "occupation": "Acceso por cuerdas, nivel 1",
+      "context": "trabajos especializados en altura",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 13,
+      "occupation": "Acceso por cuerdas, nivel 2",
+      "context": "progresión de competencias en altura",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 14,
+      "occupation": "Acceso por cuerdas, nivel 3",
+      "context": "especialización en trabajos verticales",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 15,
+      "occupation": "Manipulación de contenedores con grúa telescópica",
+      "context": "operaciones portuarias",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 16,
+      "occupation": "Operación de grúa pórtico de muelle",
+      "context": "carga y descarga portuaria",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 18,
+      "occupation": "Preparación de alimentos en escuelas",
+      "context": "alimentación escolar",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 19,
+      "occupation": "Instalación de aire acondicionado hasta 3 TR",
+      "context": "climatización",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 20,
+      "occupation": "Instalación de refrigeración comercial",
+      "context": "refrigeración especializada",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 21,
+      "occupation": "Mantenimiento de aire acondicionado hasta 3 TR",
+      "context": "servicios de climatización",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 22,
+      "occupation": "Mantenimiento de refrigeración comercial",
+      "context": "servicios de cadena de frío",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 23,
+      "occupation": "Servicios estéticos con aparatología",
+      "context": "servicios de estética",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 25,
+      "occupation": "Vigilancia en centros turísticos",
+      "context": "servicios turísticos",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 26,
+      "occupation": "Apoyo odontológico",
+      "context": "asistencia en salud bucal",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 27,
+      "occupation": "Diseño de alarmas y detección de incendios",
+      "context": "instalaciones de seguridad",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 28,
+      "occupation": "Operación de grúa móvil para mercancías",
+      "context": "maniobras logísticas",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 29,
+      "occupation": "Operación de grúa tipo marco",
+      "context": "movimiento de contenedores",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 1,
+      "number": 30,
+      "occupation": "Autocuidado de cuidadores de personas mayores",
+      "context": "servicios de cuidados",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5778503"
+    },
+    {
+      "doc": 2,
+      "number": 1,
+      "occupation": "Cuidado profesional de la voz hablada",
+      "context": "actividades que requieren uso profesional de la voz",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 2,
+      "occupation": "Conservación y limpieza de playas",
+      "context": "servicios ambientales",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 3,
+      "occupation": "Atención a pasajeros en aeronaves",
+      "context": "tripulación de cabina",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 4,
+      "occupation": "Conducción de tractocamión en patios de contenedores",
+      "context": "logística terrestre",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 5,
+      "occupation": "Estiba de equipaje y carga aérea",
+      "context": "servicios aeroportuarios",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 8,
+      "occupation": "Limpieza en áreas de alto tránsito",
+      "context": "mantenimiento de espacios colectivos",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 9,
+      "occupation": "Limpieza profunda de inmuebles públicos",
+      "context": "servicios de limpieza institucional",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 10,
+      "occupation": "Operación de grúa sobre rieles",
+      "context": "movimiento de carga",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 11,
+      "occupation": "Manejo de montacargas en recintos fiscalizados",
+      "context": "almacenamiento y logística",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 13,
+      "occupation": "Interpretación vocal profesional",
+      "context": "servicios artísticos",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 14,
+      "occupation": "Supervisión de mantenimiento de aeronaves",
+      "context": "mantenimiento aeronáutico",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 19,
+      "occupation": "Textiles oaxaqueños en telar de cintura",
+      "context": "producción artesanal",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 2,
+      "number": 21,
+      "occupation": "Limpieza del hogar en el sistema de cuidados",
+      "context": "servicios domésticos",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5782949"
+    },
+    {
+      "doc": 3,
+      "number": 16,
+      "occupation": "Extensiones de uñas con gel suave",
+      "context": "servicios de estética",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5791388"
+    },
+    {
+      "doc": 3,
+      "number": 26,
+      "occupation": "Servicios de bienestar capilar y facial Head Spa",
+      "context": "servicios de cuidado personal",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5791388"
+    },
+    {
+      "doc": 3,
+      "number": 27,
+      "occupation": "Servicios de Pilates Reformer",
+      "context": "actividad física profesional",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5791388"
+    },
+    {
+      "doc": 3,
+      "number": 29,
+      "occupation": "Operación segura de bombas centrífugas industriales",
+      "context": "procesos de transformación de hidrocarburos",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5791388"
+    }
+  ],
+  "connectivity": [
+    {
+      "entity": "Aguascalientes",
+      "home2024": 82.4,
+      "use2020": 78.15,
+      "use2024": 87.74,
+      "clinics": 0,
+      "schools": 203
+    },
+    {
+      "entity": "Baja California",
+      "home2024": 81.6,
+      "use2020": 83.76,
+      "use2024": 86.38,
+      "clinics": 145,
+      "schools": 117
+    },
+    {
+      "entity": "Baja California Sur",
+      "home2024": 80.4,
+      "use2020": 81,
+      "use2024": 90.43,
+      "clinics": 65,
+      "schools": 114
+    },
+    {
+      "entity": "Campeche",
+      "home2024": 71.5,
+      "use2020": 70.16,
+      "use2024": 84.14,
+      "clinics": 103,
+      "schools": 151
+    },
+    {
+      "entity": "Coahuila",
+      "home2024": 83.1,
+      "use2020": 76.38,
+      "use2024": 88.15,
+      "clinics": 0,
+      "schools": 246
+    },
+    {
+      "entity": "Colima",
+      "home2024": 77.1,
+      "use2020": 81.93,
+      "use2024": 87.82,
+      "clinics": 105,
+      "schools": 67
+    },
+    {
+      "entity": "Chiapas",
+      "home2024": 50.7,
+      "use2020": 45.05,
+      "use2024": 64.92,
+      "clinics": 468,
+      "schools": 1622
+    },
+    {
+      "entity": "Chihuahua",
+      "home2024": 77.6,
+      "use2020": 77.94,
+      "use2024": 85.23,
+      "clinics": 0,
+      "schools": 521
+    },
+    {
+      "entity": "Ciudad de México",
+      "home2024": 84.4,
+      "use2020": 84.39,
+      "use2024": 87.93,
+      "clinics": 128,
+      "schools": 41
+    },
+    {
+      "entity": "Durango",
+      "home2024": 63.9,
+      "use2020": 77.28,
+      "use2024": 82.85,
+      "clinics": 0,
+      "schools": 549
+    },
+    {
+      "entity": "Guanajuato",
+      "home2024": 75.3,
+      "use2020": 66.98,
+      "use2024": 78.84,
+      "clinics": 2,
+      "schools": 1208
+    },
+    {
+      "entity": "Guerrero",
+      "home2024": 58.9,
+      "use2020": 60.16,
+      "use2024": 77.48,
+      "clinics": 753,
+      "schools": 1213
+    },
+    {
+      "entity": "Hidalgo",
+      "home2024": 70.2,
+      "use2020": 68.88,
+      "use2024": 83.21,
+      "clinics": 384,
+      "schools": 747
+    },
+    {
+      "entity": "Jalisco",
+      "home2024": 80.9,
+      "use2020": 75.04,
+      "use2024": 87.69,
+      "clinics": 0,
+      "schools": 571
+    },
+    {
+      "entity": "Estado de México",
+      "home2024": 76.7,
+      "use2020": 77.7,
+      "use2024": 86.02,
+      "clinics": 938,
+      "schools": 1405
+    },
+    {
+      "entity": "Michoacán",
+      "home2024": 67.7,
+      "use2020": 59.87,
+      "use2024": 82.5,
+      "clinics": 352,
+      "schools": 1023
+    },
+    {
+      "entity": "Morelos",
+      "home2024": 74.4,
+      "use2020": 72.5,
+      "use2024": 84.21,
+      "clinics": 133,
+      "schools": 152
+    },
+    {
+      "entity": "Nayarit",
+      "home2024": 66.9,
+      "use2020": 67.48,
+      "use2024": 83,
+      "clinics": 226,
+      "schools": 332
+    },
+    {
+      "entity": "Nuevo León",
+      "home2024": 83.7,
+      "use2020": 82.77,
+      "use2024": 86.69,
+      "clinics": 0,
+      "schools": 149
+    },
+    {
+      "entity": "Oaxaca",
+      "home2024": 55.5,
+      "use2020": 54.07,
+      "use2024": 69.24,
+      "clinics": 630,
+      "schools": 1504
+    },
+    {
+      "entity": "Puebla",
+      "home2024": 61.8,
+      "use2020": 62.61,
+      "use2024": 78,
+      "clinics": 573,
+      "schools": 1354
+    },
+    {
+      "entity": "Querétaro",
+      "home2024": 79.5,
+      "use2020": 70,
+      "use2024": 85,
+      "clinics": 0,
+      "schools": 208
+    },
+    {
+      "entity": "Quintana Roo",
+      "home2024": 82.3,
+      "use2020": 80.58,
+      "use2024": 90.69,
+      "clinics": 136,
+      "schools": 181
+    },
+    {
+      "entity": "San Luis Potosí",
+      "home2024": 65.5,
+      "use2020": 66.35,
+      "use2024": 79.65,
+      "clinics": 187,
+      "schools": 962
+    },
+    {
+      "entity": "Sinaloa",
+      "home2024": 78.9,
+      "use2020": 75.53,
+      "use2024": 87.83,
+      "clinics": 247,
+      "schools": 371
+    },
+    {
+      "entity": "Sonora",
+      "home2024": 84.4,
+      "use2020": 82.58,
+      "use2024": 91.34,
+      "clinics": 194,
+      "schools": 276
+    },
+    {
+      "entity": "Tabasco",
+      "home2024": 71.7,
+      "use2020": 68.23,
+      "use2024": 83.52,
+      "clinics": 405,
+      "schools": 439
+    },
+    {
+      "entity": "Tamaulipas",
+      "home2024": 74.9,
+      "use2020": 80.26,
+      "use2024": 87.74,
+      "clinics": 246,
+      "schools": 255
+    },
+    {
+      "entity": "Tlaxcala",
+      "home2024": 61.5,
+      "use2020": 72.53,
+      "use2024": 82.23,
+      "clinics": 170,
+      "schools": 133
+    },
+    {
+      "entity": "Veracruz",
+      "home2024": 64,
+      "use2020": 58.73,
+      "use2024": 77.17,
+      "clinics": 579,
+      "schools": 2891
+    },
+    {
+      "entity": "Yucatán",
+      "home2024": 73.9,
+      "use2020": 74.34,
+      "use2024": 85.96,
+      "clinics": 192,
+      "schools": 326
+    },
+    {
+      "entity": "Zacatecas",
+      "home2024": 78.2,
+      "use2020": 63.65,
+      "use2024": 85.05,
+      "clinics": 200,
+      "schools": 857
+    }
+  ],
+  "salarySource": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5775534",
+  "connectivitySources": {
+    "coverage": "https://sidof.segob.gob.mx/notas/docFuente/5785190",
+    "program": "https://sidof.segob.gob.mx/notas/docFuente/5785058"
+  },
+  "methodology": "Transcripción de datos públicos de cuadros y listas oficiales. ENOE: Cuadro 5 de los boletines de 2026. Salarios: resolutivo octavo para 2026. Competencias: listas de acuerdos publicados en 2026; comprobar versiones y vigencia antes de solicitar certificación. Conectividad: tablas oficiales de los programas 2026; cifras de diagnóstico 2024 y metas 2026, no ejecución."
+}
