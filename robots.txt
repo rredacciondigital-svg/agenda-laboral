@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rredacciondigital-svg.github.io/agenda-laboral/sitemap.xml
