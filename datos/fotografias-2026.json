@@ -1,0 +1,150 @@
+{
+  "photos": {
+    "fair": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Job_Fair_(52440612784).jpg/960px-Job_Fair_(52440612784).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Job_Fair_(52440612784).jpg",
+      "author": "Marc A. Hermann / Metropolitan Transportation Authority",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Feria de empleo en East Harlem, Nueva York (2022)",
+      "source": "https://commons.wikimedia.org/wiki/File:Job_Fair_(52440612784).jpg"
+    },
+    "factory": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Empleado_fabrica.jpg/960px-Empleado_fabrica.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Empleado_fabrica.jpg",
+      "author": "Labanderadeadiosayer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Persona operando maquinaria industrial (2018)",
+      "source": "https://commons.wikimedia.org/wiki/File:Empleado_fabrica.jpg"
+    },
+    "market": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Woman_Vendor_at_Fruit_Stall_-_Thursday_Market_-_Narvarte_-_Mexico_City_-_Mexico.jpg/960px-Woman_Vendor_at_Fruit_Stall_-_Thursday_Market_-_Narvarte_-_Mexico_City_-_Mexico.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Woman_Vendor_at_Fruit_Stall_-_Thursday_Market_-_Narvarte_-_Mexico_City_-_Mexico.jpg",
+      "author": "Adam Jones",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Comerciante en el tianguis de Narvarte, Ciudad de México (2022)",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_Vendor_at_Fruit_Stall_-_Thursday_Market_-_Narvarte_-_Mexico_City_-_Mexico.jpg"
+    },
+    "market2": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Los_mercados_de_M%C3%A9xico.jpg/960px-Los_mercados_de_M%C3%A9xico.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Los_mercados_de_M%C3%A9xico.jpg",
+      "author": "Estefanía Robles",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Mercado República, San Luis Potosí (2019)",
+      "source": "https://commons.wikimedia.org/wiki/File:Los_mercados_de_M%C3%A9xico.jpg"
+    },
+    "office": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Office_workers_COVID-19_Mexico_City.jpg/960px-Office_workers_COVID-19_Mexico_City.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Office_workers_COVID-19_Mexico_City.jpg",
+      "author": "Cocu15",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Oficinistas en Ciudad de México durante la pandemia (2020)",
+      "source": "https://commons.wikimedia.org/wiki/File:Office_workers_COVID-19_Mexico_City.jpg"
+    },
+    "construction": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Construction_workers_in_Mexico.jpg/960px-Construction_workers_in_Mexico.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Construction_workers_in_Mexico.jpg",
+      "author": "© Tomas Castelazo, www.tomascastelazo.com",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Trabajadores de la construcción en México (2018)",
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_workers_in_Mexico.jpg"
+    },
+    "courier": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/A_bike_courier_and_bike_commuter_in_a_pilot_bus-bike_lane_in_Mexico_City.jpg/960px-A_bike_courier_and_bike_commuter_in_a_pilot_bus-bike_lane_in_Mexico_City.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/A_bike_courier_and_bike_commuter_in_a_pilot_bus-bike_lane_in_Mexico_City.jpg",
+      "author": "Fabián Heredia Montiel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Repartidor en bicicleta y ciclista en Ciudad de México (2019)",
+      "source": "https://commons.wikimedia.org/wiki/File:A_bike_courier_and_bike_commuter_in_a_pilot_bus-bike_lane_in_Mexico_City.jpg"
+    },
+    "classroom": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Computer_classroom.JPG/960px-Computer_classroom.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Computer_classroom.JPG",
+      "author": "Antonio Chaves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Aula universitaria de informática (2015)",
+      "source": "https://commons.wikimedia.org/wiki/File:Computer_classroom.JPG"
+    },
+    "training": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Taller_de_Wikipedia_y_Wikidata_para_la_clase_de_Arte_mexicano_(2026)_-_09.jpg/960px-Taller_de_Wikipedia_y_Wikidata_para_la_clase_de_Arte_mexicano_(2026)_-_09.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Taller_de_Wikipedia_y_Wikidata_para_la_clase_de_Arte_mexicano_(2026)_-_09.jpg",
+      "author": "Luisalvaz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Taller de Wikipedia y Wikidata en un aula de cómputo (2026)",
+      "source": "https://commons.wikimedia.org/wiki/File:Taller_de_Wikipedia_y_Wikidata_para_la_clase_de_Arte_mexicano_(2026)_-_09.jpg"
+    },
+    "cashier": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cajera_supermercado.jpg/960px-Cajera_supermercado.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Cajera_supermercado.jpg",
+      "author": "Manzanita2203",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Cajera de supermercado (2023)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cajera_supermercado.jpg"
+    },
+    "pharmacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Multicare_pharmacist.jpg/960px-Multicare_pharmacist.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/Multicare_pharmacist.jpg",
+      "author": "Woonjiawei",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Personal de farmacia detrás del mostrador (2016)",
+      "source": "https://commons.wikimedia.org/wiki/File:Multicare_pharmacist.jpg"
+    },
+    "cleaning": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tired_middle-aged_woman_cleaning_a_living_room_in_a_house_while_wearing_gloves_and_an_apron.jpg/960px-Tired_middle-aged_woman_cleaning_a_living_room_in_a_house_while_wearing_gloves_and_an_apron.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tired_middle-aged_woman_cleaning_a_living_room_in_a_house_while_wearing_gloves_and_an_apron.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Persona realizando tareas de limpieza en un hogar (2026)",
+      "source": "https://commons.wikimedia.org/wiki/File:Tired_middle-aged_woman_cleaning_a_living_room_in_a_house_while_wearing_gloves_and_an_apron.jpg"
+    },
+    "inclusion": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Inclusi%C3%B3n_en_el_%C3%A1mbito_laboral_03.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Inclusi%C3%B3n_en_el_%C3%A1mbito_laboral_03.jpg",
+      "author": "Gobierno de la Ciudad de México",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Presentación de una estrategia de inclusión laboral en Ciudad de México (2019)",
+      "source": "https://commons.wikimedia.org/wiki/File:Inclusi%C3%B3n_en_el_%C3%A1mbito_laboral_03.jpg"
+    }
+  },
+  "assignments": {
+    "la-feria-de-empleo-para-grupos-vulnerables-de-octubre-de-2026": "fair",
+    "la-vinculacion-laboral-entre-empresas-suizas-y-postulantes-en-mexico": "fair",
+    "el-programa-de-apoyo-al-empleo-actualiza-sus-documentos-operativos": "fair",
+    "salario-minimo-de-2026-dos-zonas-geograficas-dos-montos": "market2",
+    "el-salario-de-cotizacion-de-septiembre-de-2026-fue-de-666-pesos-diarios": "factory",
+    "conasami-publica-el-ajuste-salarial-previsto-para-2027": "market2",
+    "la-reduccion-gradual-de-la-jornada-laboral-tiene-un-calendario-legal": "office",
+    "la-inspeccion-laboral-de-2026-prioriza-centros-de-trabajo-con-mayor-riesgo": "factory",
+    "la-capacitacion-tripartita-pone-el-dialogo-social-en-la-agenda-de-diciembre": "training",
+    "albanileria-el-salario-minimo-profesional-durante-2026": "construction",
+    "el-salario-minimo-profesional-para-personal-de-mostrador-en-farmacias": "pharmacy",
+    "cajeros-de-maquina-registradora-la-referencia-salarial-de-2026": "cashier",
+    "iztacalco-incorpora-un-centro-de-evaluacion-de-habilidades-para-la-insercion-laboral": "inclusion",
+    "el-trabajo-del-hogar-afiliado-al-imss-una-mirada-a-la-composicion-por-sexo": "cleaning",
+    "mexico-publica-instrumentos-de-politica-laboral-para-personas-con-discapacidad": "inclusion",
+    "formacion-publica-en-ia-la-segunda-convocatoria-de-2026": "classroom",
+    "el-encuentro-de-estudiantes-y-empresas-del-centro-publico-de-formacion-en-ia": "training",
+    "la-proteccion-integral-de-trabajadores-de-plataformas-a-junio-de-2026": "courier",
+    "septiembre-de-2026-el-empleo-afiliado-llego-a-22-9-millones-de-puestos": "factory",
+    "el-empleo-del-hogar-registrado-en-octubre-de-2026": "cleaning",
+    "la-afiliacion-de-trabajadores-del-hogar-en-septiembre-de-2026": "cleaning",
+    "donde-consultar-oportunidades-de-trabajo-sin-pagar-por-el-acceso": "fair",
+    "el-empleo-registrado-en-el-imss-rebaso-los-23-millones-de-puestos-en-octubre-de-2026": "factory",
+    "el-salario-de-cotizacion-promedio-alcanzo-664-70-pesos-en-octubre-de-2026": "factory",
+    "el-salario-minimo-general-sube-13-en-2026": "market",
+    "el-trabajo-en-plataformas-digitales-despues-del-piloto-de-2025": "courier",
+    "la-participacion-economica-nacional-fue-de-59-en-el-tercer-trimestre-de-2026": "market"
+  }
+}
